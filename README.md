@@ -1,1 +1,0 @@
-# akerele-paul-resume
